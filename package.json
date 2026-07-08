@@ -1,0 +1,12 @@
+{
+  "name": "gobus",
+  "version": "1.0.0",
+  "description": "RedBus-style bus ticket booking app with a lightweight backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

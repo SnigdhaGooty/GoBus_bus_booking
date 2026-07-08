@@ -1,0 +1,24 @@
+[
+  {
+    "id": "1",
+    "passengerName": "snigdha gooty",
+    "email": "abc@gmail.com",
+    "phone": "1254698574",
+    "busName": "Kaveri Express",
+    "route": "Bengaluru \u2192 Chennai",
+    "seat": 6,
+    "bookedAt": "7/8/2026, 2:49:10 PM",
+    "createdAt": "2026-07-08T09:19:11.064650Z"
+  },
+  {
+    "id": "2",
+    "passengerName": "gfd",
+    "email": "fre@gmail.com",
+    "phone": "45872469854",
+    "busName": "Pearl Travels",
+    "route": "Bengaluru \u2192 Chennai",
+    "seat": 15,
+    "bookedAt": "7/8/2026, 3:12:01 PM",
+    "createdAt": "2026-07-08T09:42:01.818069Z"
+  }
+]

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GoBus — Bus Ticket Booking</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Fast, reliable, comfortable</p>
+        <h1>GoBus — Book your next bus trip in minutes.</h1>
+        <p class="hero-text">
+          Compare routes, choose your seat, and travel with confidence.
+        </p>
+
+        <form id="search-form" class="search-card">
+          <div class="field">
+            <label for="from">From</label>
+            <input id="from" name="from" type="text" value="Bengaluru" required />
+          </div>
+          <div class="field">
+            <label for="to">To</label>
+            <input id="to" name="to" type="text" value="Chennai" required />
+          </div>
+          <div class="field">
+            <label for="date">Date</label>
+            <input id="date" name="date" type="date" required />
+          </div>
+          <button type="submit">Search Buses</button>
+        </form>
+      </div>
+    </header>
+
+    <main class="main-layout">
+      <section class="results-panel">
+        <div class="section-title">
+          <h2>Available buses</h2>
+          <p>Choose a bus that fits your schedule and comfort.</p>
+        </div>
+        <div id="bus-results" class="bus-list"></div>
+      </section>
+
+      <aside class="side-panel">
+        <section class="booking-card">
+          <div class="section-title compact">
+            <h2>Book your seat</h2>
+            <p>Pick a seat and fill in your details.</p>
+          </div>
+          <div id="selected-bus" class="selected-bus">
+            <p>Select a bus to begin booking.</p>
+          </div>
+
+          <div class="seat-map-wrapper">
+            <div class="legend">
+              <span><i class="seat free"></i>Free</span>
+              <span><i class="seat booked"></i>Booked</span>
+              <span><i class="seat selected"></i>Selected</span>
+            </div>
+            <div class="seat-map-header">
+              <span class="driver-label">Front / Driver</span>
+            </div>
+            <div id="seat-map" class="seat-map"></div>
+          </div>
+
+          <form id="booking-form" class="booking-form">
+            <input id="passenger-name" type="text" placeholder="Passenger name" required />
+            <input id="email" type="email" placeholder="Email" required />
+            <input id="phone" type="tel" placeholder="Phone" required />
+            <button type="submit">Confirm Booking</button>
+          </form>
+          <p id="booking-message" class="booking-message" aria-live="polite"></p>
+        </section>
+
+        <section class="booking-card">
+          <div class="section-title compact">
+            <h2>Recent bookings</h2>
+            <p>Your saved tickets appear here.</p>
+          </div>
+          <div id="bookings-list" class="bookings-list"></div>
+        </section>
+      </aside>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
